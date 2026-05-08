@@ -6,6 +6,21 @@
         {
           "version": "2026-04-08"
         }
+      ],
+      "dev.ucp.shopping.catalog.search": [
+        {
+          "version": "2026-04-08"
+        }
+      ],
+      "dev.ucp.shopping.catalog.lookup": [
+        {
+          "version": "2026-04-08"
+        }
+      ],
+      "dev.shopify.catalog.storefront": [
+        {
+          "version": "2026-04-08"
+        }
       ]
     }
   }
